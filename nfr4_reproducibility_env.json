@@ -1,0 +1,16 @@
+{
+  "python_version": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "processor": "x86_64",
+  "random_state": 42,
+  "n_benchmark_urls": 300,
+  "nfr3_network_blocked_during_inference": true,
+  "libraries": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "joblib": "1.6.0",
+    "tldextract": "5.4.0"
+  }
+}

@@ -1,0 +1,4 @@
+Aibė,Iš viso URL,Teisėti (0),Phishing (1),Phishing dalis (%),Unikalūs domenai
+Mokymo aibė (PhreshPhish 80%),535871,299666,236205,44.08,149330
+Vidinis testas (PhreshPhish 20%),118668,68239,50429,42.5,37333
+"Išorinis testas (Kaggle 706K, be sankirtos)",409311,277594,131717,32.18,167924

@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-12-05T09:54:15.163660+00:00",
+  "python_version": "3.13.18",
+  "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "random_state": 42,
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "tldextract": "5.4.0"
+  }
+}

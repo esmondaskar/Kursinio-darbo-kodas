@@ -1,0 +1,13 @@
+model,feature_set,balancing,mean_ms,median_ms,p95_ms,max_ms,nfr1_ok
+LR,baseline,class_weight,6.603,5.835,12.251,27.473,True
+RF,baseline,class_weight,10.462,10.187,12.561,17.399,True
+XGB,baseline,class_weight,4.341,4.19,5.515,16.764,True
+LR,extended,class_weight,5.29,5.106,6.668,9.555,True
+RF,extended,class_weight,19.022,18.852,24.754,32.301,True
+XGB,extended,class_weight,7.388,7.088,9.996,13.839,True
+LR,baseline,undersampling,4.24,4.071,5.464,6.81,True
+RF,baseline,undersampling,11.009,10.376,15.641,22.848,True
+XGB,baseline,undersampling,7.862,4.775,20.02,23.152,True
+LR,extended,undersampling,8.341,7.989,10.902,15.473,True
+RF,extended,undersampling,14.104,13.142,17.505,99.558,True
+XGB,extended,undersampling,8.314,8.039,10.103,21.073,True
