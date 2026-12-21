@@ -1,4 +1,4 @@
-# Phishing URL aptikimas: eksperimentinė kursinio darbo dalis
+# Phishing URL aptikimas: praktinė kursinio darbo dalis
 
 Šiame archyve yra kursinio darbo praktinės dalies eksperimentas: 12 klasifikavimo modelių (3 algoritmai × 2 požymių rinkiniai × 2 klasių balansavimo strategijos), apmokytų aptikti phishing URL tik pagal pačią URL eilutę, be turinio ar išorinių užklausų. Modeliai mokomi ir vidiniu būdu testuojami su **PhreshPhish**, o atsparumas duomenų šaltinio pasikeitimui tikrinamas su visiškai nepriklausomu **Kaggle 706K** rinkiniu.
 
